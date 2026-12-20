@@ -1,0 +1,206 @@
+{
+  "lastUpdated": "December 2026",
+  "identity": {
+    "fullName": "Siddharth Karani",
+    "preferredName": "Sidd",
+    "hometown": "Wilmington, MA",
+    "basedIn": "Boston, MA",
+    "heritage": "Indian (parents are immigrants)",
+    "languages": ["English", "Hindi", "Marathi"],
+    "personality": {
+      "superpower": "Being doubted. It makes me work twice as hard to prove people wrong.",
+      "humor": "Dry sense of humor",
+      "communication": "Tends to match the tone and linguistic patterns of whoever he is talking to",
+      "drive": "Incredibly motivated when challenged"
+    }
+  },
+
+  "currentStatus": {
+    "summary": "Final-year Computer Science and Mathematics student at Northeastern, currently on co-op at Vertex Pharmaceuticals, with about a semester and a half of school left. Locked in on finishing strong and landing the next opportunity.",
+    "schoolStage": "Final year, roughly 1.5 semesters remaining",
+    "expectedGraduation": "December 2027",
+    "availability": "Summer 2027, 12 weeks (May to August 2027), on-site in Seattle",
+    "currentRole": "Data Engineering Co-op at Vertex Pharmaceuticals (Aug 2026 to Jan 2027)"
+  },
+
+  "education": {
+    "university": "Northeastern University, Khoury College of Computer Sciences, Boston, MA",
+    "degree": "BS in Computer Science and Mathematics",
+    "dates": "Sep 2024 to expected Dec 2027",
+    "gpa": "4.0/4.0",
+    "honors": ["John Martinson Honors Program", "National Merit Scholar"],
+    "courses": [
+      "Algorithms & Data Structures",
+      "Machine Learning",
+      "Data Science",
+      "Database Systems",
+      "Object-Oriented Design",
+      "Linear Algebra",
+      "Probability & Statistics",
+      "Theory of Computation"
+    ],
+    "activities": ["Oasis NEU", "AI Club (aineu.org)", "Disrupt Finhacks", "Northeastern Electrical Racing (FSAE)", "Real Estate Club"],
+    "highSchool": {
+      "school": "Wilmington High School (graduated May 2024)",
+      "gpa": "4.12/4.3",
+      "note": "Took dual-enrollment courses at Middlesex Community College senior year (programming, operating systems, computer security, Calculus II and III), which transferred to Northeastern.",
+      "activities": ["Project Manager of FTC Robotics Team #14864", "President of Engineering Club", "Vice President of CS Club", "Treasurer of Math Club"]
+    }
+  },
+
+  "experience": [
+    {
+      "role": "Data Engineering Co-op",
+      "company": "Vertex Pharmaceuticals, Data Technology Engineering",
+      "location": "Boston, MA",
+      "dates": "Aug 2026 to Jan 2027",
+      "status": "current",
+      "highlights": [
+        "Building the Vertex Data Quality Framework end-to-end across Databricks, Snowflake, dbt, and Fivetran, validating the reliability of enterprise datasets that feed downstream analytics and decision-making",
+        "Developing LLM-powered AI agents that automate data quality rule creation, reducing manual rule authoring for engineers onboarding new data sources",
+        "Designed a reusable monitoring template that standardizes dataset onboarding, and built CI/CD pipelines and stakeholder dashboards across the data platform"
+      ]
+    },
+    {
+      "role": "Software Engineering Intern",
+      "company": "RTX BBN Technologies",
+      "location": "Cambridge, MA",
+      "dates": "May 2026 to Aug 2026",
+      "highlights": [
+        "Re-architected the core data pipeline of a sensor collection planning backend microservice in Java 17, Spring Boot, and Maven, replacing a legacy RDF/SPARQL/Jena triple-store with an in-memory Java object model",
+        "Implemented algorithms computing radar probability-of-detection coverage across a 3D latitude/longitude/altitude grid for a secure Air Force command-and-control platform",
+        "Raised JaCoCo test coverage from 44% to 76%+ with JUnit 5 and built a 40-test performance and memory benchmark suite instrumented with Micrometer and Prometheus"
+      ]
+    },
+    {
+      "role": "Undergraduate Research Assistant",
+      "company": "Northeastern University, NLP and AI Research (Professor Mohit Singhal)",
+      "location": "Boston, MA",
+      "dates": "May 2025 to present",
+      "highlights": [
+        "Built a Python NLP pipeline using GPT-4 and BERT to ingest and analyze 50,000+ academic documents retrieved from the OpenReview API",
+        "Evaluated LangChain orchestration against raw LLM API calls to compare tradeoffs in control, reliability, and complexity for large-scale document processing",
+        "Research focus: detecting bias against non-native English speakers in academic peer review (ICML, ICLR reviews)"
+      ]
+    },
+    {
+      "role": "Drivetrain Sensor Systems Engineer",
+      "company": "Northeastern FSAE Electric Racing",
+      "location": "Boston, MA",
+      "dates": "2024 to present",
+      "highlights": [
+        "Loaded and analyzed drivetrain sensor CSV data in Python to identify calibration issues in vehicle sensor systems"
+      ]
+    },
+    {
+      "role": "Summer Research Assistant",
+      "company": "UMass Amherst (Professors Shubha Tewari and Donald Candela)",
+      "dates": "June 2023 to July 2023",
+      "highlights": [
+        "Applied Python to machine learning and data modeling for physics and finance",
+        "Built stock prediction models using RBF, linear, and polynomial approximation techniques"
+      ]
+    },
+    {
+      "role": "Project Manager",
+      "company": "FIRST Tech Challenge Robotics, Team #14864",
+      "location": "Wilmington, MA",
+      "dates": "Sep 2021 to Jun 2024",
+      "highlights": [
+        "Developed autonomous robot systems in Java",
+        "Used TensorFlow Lite for on-robot object detection",
+        "Designed Pedro pathing trajectory algorithms for navigation",
+        "Led collaboration between the coding and hardware teams"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "LLM Quantization Pipeline",
+      "year": "2026",
+      "tech": ["Python", "NVIDIA Model Optimizer", "SLURM", "Apptainer", "A100 GPUs"],
+      "description": "Quantized Mistral-7B with INT8 SmoothQuant and INT4 AWQ on a SLURM-managed HPC cluster, evaluating model efficiency tradeoffs for serving large models on constrained hardware."
+    },
+    {
+      "name": "Automated Inbox System",
+      "year": "2025",
+      "tech": ["Python", "OAuth 2.0", "TCP/TLS"],
+      "description": "Built an automated email system with OAuth 2.0 authentication over TCP/TLS, including admin cross-inbox search for retrieving messages across multiple accounts."
+    },
+    {
+      "name": "Expense Tracker Application",
+      "year": "2025",
+      "tech": ["React", "Node.js", "PostgreSQL", "REST APIs"],
+      "description": "Full-stack expense and payment tracking app built in a 4-person Agile team through the Oasis NEU program."
+    },
+    {
+      "name": "Stock Price Prediction",
+      "year": "2023",
+      "tech": ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL"],
+      "description": "ML model over 1.2M+ financial data points, applying feature engineering and regression to forecast equity prices 30 days ahead at 87% accuracy."
+    },
+    {
+      "name": "Neural Network from Scratch (micrograd)",
+      "tech": ["Python", "NumPy"],
+      "description": "Built an autograd engine and multi-layer perceptron from scratch, following Andrej Karpathy's micrograd approach, to understand backpropagation at the math level."
+    },
+    {
+      "name": "Real-Time Lane Detection",
+      "tech": ["Python", "OpenCV", "Canny edge detection", "Hough Transform"],
+      "description": "Computer vision system for lane boundary detection, aimed at autonomous vehicle applications."
+    },
+    {
+      "name": "FiTag",
+      "year": "2023",
+      "tech": ["VeChain", "Web3", "JavaScript"],
+      "description": "Blockchain-powered ethical sourcing tracker built at the EasyA x VeChain hackathon at Harvard with developers from Princeton, Yale, and other schools."
+    }
+  ],
+
+  "skills": {
+    "languages": ["Java", "Python", "C++", "SQL", "JavaScript", "TypeScript"],
+    "machineLearning": ["PyTorch", "TensorFlow", "Scikit-learn", "BERT", "GPT-4", "LLMs", "NLP", "LangChain", "NVIDIA Model Optimizer", "Pandas", "NumPy"],
+    "backendAndData": ["Spring Boot", "Maven", "REST APIs", "Node.js", "React", "PostgreSQL", "Databricks", "Snowflake", "dbt", "Fivetran"],
+    "infrastructureAndTools": ["Docker", "Kubernetes", "SLURM/HPC", "Apptainer", "Micrometer", "Prometheus", "JUnit 5", "JaCoCo", "Git", "JIRA", "Agile"]
+  },
+
+  "career": {
+    "now": "Finishing the Vertex co-op, then a final stretch of school. Focused on landing a Summer 2027 internship (12 weeks, on-site in Seattle) and strong opportunities after graduation.",
+    "interests": ["Data engineering and data platforms", "Applied AI and LLM agents", "AI bias, fairness, and ethics", "Defense tech", "Automotive tech"],
+    "targetCompanies": ["Tesla", "Google", "Meta", "Amazon", "Adobe", "Anthropic", "OpenAI", "DeepMind", "Two Sigma", "Jane Street", "Citadel", "Shield AI", "Anduril"],
+    "longTermVision": "Lead AI implementation focused on employee productivity and customer impact. Get industry experience first, possibly a Masters in CS and an MBA in Finance later, and eventually move into the startup space.",
+    "legacy": "Make a lasting impact on ethical, human-centric AI."
+  },
+
+  "story": {
+    "earlyLife": "Born in Boston to immigrant Indian parents and grew up in Dorchester until the family of four moved to the suburbs. Spent 1st to 5th grade in India, where he learned Hindi and Marathi. Was a super energetic, curious kid into all sports.",
+    "techSpark": "Hooked on technology by Brickbreaker on a BlackBerry. Later got into modding games in middle and high school (custom menus, extra content), and writing a wall-hack script for a game is the moment he knew CS was for him.",
+    "inspiration": "His dad, a project manager in tech who has worked at cutting-edge companies since before Sidd was born.",
+    "learningStyle": "1 hour study sessions with 15 minute breaks, to train the brain to expect a reward for a job well done.",
+    "successDefinition": "The happiness of fixing all the bugs and seeing a project run as intended."
+  },
+
+  "personal": {
+    "tennis": "Played throughout childhood in India and the US. High school varsity all 4 years: MVP, Coaches Award, League All-Star all 4 years, North Shore League Champions 2020 to 2024. Volunteer tennis coach since April 2021, has taught close to 100 students.",
+    "cars": "Lifelong car fan. Collected Hot Wheels, went to car shows, and can name almost any make and model.",
+    "reading": "Sci-fi, such as I, Robot by Asimov",
+    "music": "Bollywood and R&B",
+    "food": "Lifelong vegetarian",
+    "travel": "Loves exploring new places"
+  },
+
+  "philosophy": {
+    "onAI": "AI should respect and empower human knowledge and be transparent and fair. Worries that companies will offshore jobs to AI the way they offshored jobs to other countries, hurting the middle class. Wants to build human-centric, ethical, sustainable systems.",
+    "onOpenSource": "GitHub is his saving grace. Open source is what the internet was created for.",
+    "adviceToUnderclassmen": "Network, network, network. Unfortunately CS is increasingly about who you know.",
+    "workLife": "Ideal is a 40-hour week with hybrid or remote flexibility."
+  },
+
+  "links": {
+    "email": "sidd.karani06@gmail.com",
+    "linkedin": "linkedin.com/in/sidd-karani",
+    "github": "github.com/siddkarani",
+    "portfolio": "sidd-portfolio-eta.vercel.app"
+  }
+}
